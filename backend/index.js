@@ -6,7 +6,7 @@ const accountRoutes = require("./routes/accountRoutes");
 
 app.use(
   cors({
-    origin: "https://payments-app-dusky.vercel.app",
+    origin: "http://localhost:5173",
     credentials: true,
   })
 );
